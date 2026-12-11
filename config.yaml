@@ -1,0 +1,14 @@
+device: auto
+video:
+  model_path: models/video_model_colab_ft
+  num_frames: 5
+audio:
+  wavlm_model: microsoft/wavlm-base-plus
+  mlp_checkpoint: outputs/clf_ep6_torchscript.pt
+text:
+  stt_model: openai/whisper-tiny
+  chunk_length_s: 30
+  text_head: outputs/text_model/head_best.pt
+fusion:
+  model_path: models/fusion_model.pkl
+  threshold: 0.5

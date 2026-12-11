@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+torchaudio==2.6.0+cpu
+transformers==4.57.1
+scikit-learn==1.6.1
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow==10.2.0
+soundfile==0.13.1
+librosa==0.11.0
+tqdm==4.67.1
+PyYAML==6.0.2
+matplotlib==3.10.1
+pandas==2.2.3
+streamlit==1.68.0
+# NOTE: also run `pip install --no-deps facenet-pytorch` — installed without
+# deps because its pins would downgrade the torch version above.
