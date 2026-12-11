@@ -1,0 +1,105 @@
+# ===========================
+# Virtual Environments
+# ===========================
+deepfake-detection-system/
+.venv/
+.venv_audio/
+.venv_cpu/
+venv_text/
+
+# ===========================
+# Data & Preprocessed Assets
+# (FaceForensics++ videos are under EULA — never commit)
+# ===========================
+data/
+text/
+vids/
+demo_input/
+temp_audio/
+
+# ===========================
+# Local working notes / reports
+# ===========================
+AUDIT_PLAN.md
+docs/
+skill-observations/
+report.json
+smoke_*.json
+
+# ===========================
+# Media (FF++ EULA — never commit videos)
+# ===========================
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.wav
+*.mp3
+*.flac
+test/
+
+# ===========================
+# Model Weights & Checkpoints
+# ===========================
+models/
+video_model/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+*.bin
+*.zip
+
+# ===========================
+# Cached Embeddings
+# ===========================
+*.npz
+*.npy
+
+# ===========================
+# Training Outputs
+# ===========================
+outputs/
+outputs_faces_v3/
+outputs_faces_v4/
+outputs_small/
+outputs_vit/
+
+# ===========================
+# Generated / Large CSVs
+# ===========================
+audio_fake.csv
+audio_real.csv
+audio_labels.csv
+audio_labels_small.csv
+scores.csv
+scores_small.csv
+top5_most_fake.csv
+top5_most_real.csv
+myvideo_scores.csv
+flagged_files.txt
+project_tree.txt
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ===========================
+# IDE / OS
+# ===========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store

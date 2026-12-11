@@ -1,0 +1,37 @@
+name: Validate project
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  source-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile project Python files
+        run: python -m compileall -q app.py detect.py download_weights.py core scripts
+
+      - name: Keep large media and model files out of Git
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+
+          files = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
+          blocked = {".mp4", ".mov", ".avi", ".mkv", ".webm", ".m4v", ".wav", ".mp3", ".flac", ".pt", ".pth", ".safetensors", ".ckpt", ".onnx", ".bin", ".npz", ".npy"}
+          offenders = [name for name in files if name and (Path(name).suffix.lower() in blocked or Path(name).stat().st_size > 100_000_000)]
+          if offenders:
+              raise SystemExit("Remove media/model files and files over 100 MB from Git: " + ", ".join(offenders))
+          print("No media, model checkpoints, or oversized files are tracked.")
+          PY
