@@ -1,0 +1,15 @@
+.git
+deepfake-detection-system/
+.venv
+venv
+__pycache__
+*.py[cod]
+models/
+outputs/
+temp_audio/
+data/
+test/
+*.mp4
+*.mov
+*.avi
+*.mkv
