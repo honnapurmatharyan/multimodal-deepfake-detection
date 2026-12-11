@@ -1,0 +1,10 @@
+{
+    "AUC": 0.8611,
+    "Accuracy": 0.7522,
+    "video_level_AUC": 0.9395,
+    "eval": "full fine-tune on Colab T4 (best epoch by val AUC), val grouped by video id, seed 42",
+    "n_val_crops": 1933,
+    "n_val_videos": 78,
+    "trained": "2026-07-02",
+    "previous": {"AUC": 0.8272, "Accuracy": 0.7300, "eval": "head-only fine-tune (models/video_model_ft)"}
+}

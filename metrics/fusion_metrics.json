@@ -1,0 +1,9 @@
+{
+    "AUC": 0.9976133559352416,
+    "Accuracy": 0.9807155544278102,
+    "AUC_video_only_baseline": 0.9724066653995587,
+    "AUC_audio_only_baseline": 0.9470863987300077,
+    "AUC_text_only_baseline": 0.7667077961645777,
+    "train_data": "outputs/fusion_train_simulated.csv",
+    "n_test": 3941
+}
